@@ -4,10 +4,10 @@ import FloatingElement from "./FloatingElement.astro";
 // Manual Featured Projects from CV
 const featuredProjects = [
     {
-        title: "IoT-Based Biometric Attendance",
+        title: "Sistem Presensi Biometrik IoT",
         role: "Full Stack Lead",
         tech: "Laravel 10, MySQL, C++ (ESP32)",
-        desc: "End-to-end system connecting fingerprint sensors to cloud servers with real-time JSON payloads.",
+        desc: "Sistem end-to-end yang menghubungkan sensor sidik jari ke server cloud dengan payload JSON real-time.",
         icon: "👤",
         url: "https://github.com/abdul-lambada",
     },
@@ -15,15 +15,15 @@ const featuredProjects = [
         title: "SPA Auth & Management",
         role: "Lead Developer",
         tech: "Laravel 9, Vue.js 3, Sanctum",
-        desc: "Single Page Application with total separation of concern, token-based authentication, and Axios interceptors.",
+        desc: "Aplikasi Single Page dengan pemisahan concern total, otentikasi berbasis token, dan interceptor Axios.",
         icon: "🔐",
         url: "https://github.com/abdul-lambada/crud-Resfult-API-Laravel-VueJs",
     },
     {
-        title: "School Resource Planning",
+        title: "Perencanaan Sumber Daya Sekolah",
         role: "Founder / Lead Dev",
         tech: "Laravel, MySQL, Bootstrap 5",
-        desc: "SaaS solution for vocational school administration, financial tracking (e-SPP), and RBAC management.",
+        desc: "Solusi SaaS untuk administrasi sekolah kejuruan, pelacakan keuangan (e-SPP), dan manajemen RBAC.",
         icon: "🏫",
         url: "https://github.com/abdul-lambada",
     },
@@ -39,7 +39,7 @@ try {
         githubRepos = await response.json();
     }
 } catch (e) {
-    console.error("Failed to fetch GitHub repos", e);
+    console.error("Gagal mengambil repo GitHub", e);
 }
 ---
 
@@ -50,13 +50,13 @@ try {
             <div
                 class="inline-block px-4 py-2 rounded-full border border-accent-tertiary/20 text-accent-tertiary text-[10px] font-black uppercase tracking-[0.5em] mb-8"
             >
-                Primary Case Studies
+                Studi Kasus Utama
             </div>
             <h2
                 class="text-6xl md:text-8xl font-black font-heading tracking-tighter leading-none mb-10 text-white"
             >
-                FEATURED<br />
-                <span class="text-gradient">PROJECTS</span>
+                PROYEK<br />
+                <span class="text-gradient">UNGGULAN</span>
             </h2>
         </div>
 
@@ -107,7 +107,7 @@ try {
 
                                 <div class="pt-8 border-t border-white/5 mt-auto">
                                     <span class="text-[9px] font-black uppercase tracking-widest text-white/30 block mb-2">
-                                        Stack:
+                                        Teknologi:
                                     </span>
                                     <p class="text-xs font-bold text-white/70">
                                         {project.tech}
@@ -125,12 +125,12 @@ try {
             <div
                 class="inline-block px-4 py-2 rounded-full border border-accent-primary/20 text-accent-primary text-[10px] font-black uppercase tracking-[0.5em] mb-8"
             >
-                Live Neural Feed
+                Neural Feed Langsung
             </div>
             <h2
                 class="text-4xl md:text-6xl font-black font-heading tracking-tighter text-white"
             >
-                GITHUB <span class="text-accent-primary">REPOSITORIES</span>
+                REPOSITORI <span class="text-accent-primary">GITHUB</span>
             </h2>
         </div>
 
@@ -138,7 +138,7 @@ try {
             {
                 githubRepos.slice(0, 6).map((repo: any) => (
                     <a href={repo.html_url} target="_blank" class="group">
-                        <div class="glass-panel p-8 h-full border-white/5 hover:border-accent-primary/20 flex flex-col group block">
+                        <div class="glass-panel p-8 h-full border-white/5 hover:border-accent-primary/20 flex flex-col group">
                             <div class="flex justify-between items-start mb-6">
                                 <svg
                                     xmlns="http://www.w3.org/2000/svg"
@@ -165,14 +165,14 @@ try {
                             </h4>
                             <p class="text-[10px] text-white/40 font-light leading-relaxed truncate-2-lines mb-6">
                                 {repo.description ||
-                                    "No description provided for this repository."}
+                                    "Tidak ada deskripsi untuk repositori ini."}
                             </p>
                             <div class="mt-auto flex items-center gap-4">
                                 <span class="text-[8px] font-black uppercase tracking-widest text-white/20">
-                                    Updated:{" "}
+                                    Diperbarui:{" "}
                                     {new Date(
                                         repo.updated_at,
-                                    ).toLocaleDateString()}
+                                    ).toLocaleDateString("id-ID")}
                                 </span>
                             </div>
                         </div>

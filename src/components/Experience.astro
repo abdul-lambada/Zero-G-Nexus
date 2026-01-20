@@ -4,82 +4,148 @@
 
 <section id="experience" class="py-40 px-6 relative overflow-hidden">
     <div class="max-w-5xl mx-auto">
-        <div class="flex items-center gap-3 mb-16">
-            <div class="h-1px w-12 bg-white/20"></div>
+        <div class="flex items-center gap-3 mb-24">
+            <div class="h-10 w-[2px] bg-accent-secondary"></div>
             <span
-                class="text-[10px] font-black uppercase tracking-[0.5em] text-white/40"
-                >Professional Timeline</span
+                class="text-[10px] font-black uppercase tracking-[0.5em] text-accent-secondary"
+                >Lintasan Karir</span
             >
         </div>
 
-        <div class="space-y-20">
+        <div class="space-y-32">
+            <!-- Role 1 -->
             <div
-                class="grid grid-cols-1 md:grid-cols-[200px_1fr] gap-8 md:gap-20 relative"
+                class="grid grid-cols-1 md:grid-cols-[250px_1fr] gap-12 relative group"
             >
-                <div
-                    class="text-accent-secondary font-black font-heading text-xl md:text-right"
-                >
-                    2024 - PRESENT
+                <div class="md:text-right">
+                    <p
+                        class="text-accent-secondary font-black font-heading text-2xl group-hover:tracking-widest transition-all duration-500"
+                    >
+                        2024 — SEKARANG
+                    </p>
+                    <p
+                        class="text-[10px] font-bold text-white/20 uppercase tracking-[0.3em] mt-2"
+                    >
+                        Majalengka, ID
+                    </p>
                 </div>
-                <div
-                    class="relative pl-8 md:pl-0 border-l border-white/5 md:border-none"
-                >
+
+                <div class="relative pl-12 border-l border-white/5">
                     <div
-                        class="absolute -left-[5px] top-2 w-2 h-2 rounded-full bg-accent-secondary md:hidden"
+                        class="absolute -left-[6px] top-2 w-3 h-3 rounded-full bg-accent-secondary shadow-[0_0_15px_rgba(112,0,255,0.5)]"
                     >
                     </div>
+
                     <h3
-                        class="text-3xl font-black font-heading uppercase text-white mb-2"
+                        class="text-4xl font-black font-heading uppercase text-white mb-2 leading-none"
                     >
                         FOUNDER & FULL STACK DEV
                     </h3>
                     <p
-                        class="text-accent-primary font-bold text-xs uppercase tracking-widest mb-6"
+                        class="text-accent-primary font-bold text-sm uppercase tracking-[0.2em] mb-8"
                     >
                         SyntaxTrust (Akar Sekawan)
                     </p>
-                    <p
-                        class="text-white/40 font-light leading-relaxed max-w-2xl"
+
+                    <ul
+                        class="space-y-4 mb-10 text-white/50 font-light leading-relaxed"
                     >
-                        Managing the entire SDLC, from requirements gathering
-                        and database design to deployment on production servers.
-                        Managing domain infrastructure for clients and schools.
-                    </p>
+                        <li class="flex gap-4 italic">
+                            <span class="text-accent-secondary">/</span> Bertanggung
+                            jawab penuh atas Software Development Life Cycle (SDLC)
+                            mulai dari analisis hingga produksi.
+                        </li>
+                        <li class="flex gap-4 italic">
+                            <span class="text-accent-secondary">/</span> Troubleshooting
+                            bug tingkat lanjut dan pemeliharaan aplikasi di lingkungan
+                            shared hosting.
+                        </li>
+                        <li class="flex gap-4 italic">
+                            <span class="text-accent-secondary">/</span> Mengelola
+                            infrastruktur server kritis dan manajemen domain untuk
+                            institusi pendidikan.
+                        </li>
+                    </ul>
+
+                    <div class="flex flex-wrap gap-3">
+                        {
+                            [
+                                "SDLC",
+                                "Laravel",
+                                "DevOps",
+                                "Hosting",
+                                "SaaS",
+                            ].map((tag) => (
+                                <span class="px-3 py-1 rounded-sm border border-white/10 text-[8px] font-black uppercase text-white/40 tracking-widest">
+                                    {tag}
+                                </span>
+                            ))
+                        }
+                    </div>
                 </div>
             </div>
 
+            <!-- Role 2 -->
             <div
-                class="grid grid-cols-1 md:grid-cols-[200px_1fr] gap-8 md:gap-20 relative"
+                class="grid grid-cols-1 md:grid-cols-[250px_1fr] gap-12 relative group"
             >
-                <div
-                    class="text-white/30 font-black font-heading text-xl md:text-right"
-                >
-                    2023 - 2024
+                <div class="md:text-right">
+                    <p class="text-white/30 font-black font-heading text-2xl">
+                        2023 — 2024
+                    </p>
+                    <p
+                        class="text-[10px] font-bold text-white/20 uppercase tracking-[0.3em] mt-2"
+                    >
+                        Majalengka, ID
+                    </p>
                 </div>
-                <div
-                    class="relative pl-8 md:pl-0 border-l border-white/5 md:border-none"
-                >
+
+                <div class="relative pl-12 border-l border-white/5">
                     <div
-                        class="absolute -left-[5px] top-2 w-2 h-2 rounded-full bg-white/10 md:hidden"
+                        class="absolute -left-[6px] top-2 w-3 h-3 rounded-full bg-white/10"
                     >
                     </div>
+
                     <h3
-                        class="text-3xl font-black font-heading uppercase text-white mb-2"
+                        class="text-4xl font-black font-heading uppercase text-white mb-2 leading-none"
                     >
-                        VOCATIONAL TEACHER
+                        GURU KEJURUAN (TJKT)
                     </h3>
                     <p
-                        class="text-accent-primary font-bold text-xs uppercase tracking-widest mb-6"
+                        class="text-accent-primary font-bold text-sm uppercase tracking-[0.2em] mb-8"
                     >
                         SMK AL-AMIIN
                     </p>
-                    <p
-                        class="text-white/40 font-light leading-relaxed max-w-2xl"
+
+                    <ul
+                        class="space-y-4 mb-10 text-white/50 font-light leading-relaxed"
                     >
-                        Teaching Network & Programming curriculum with
-                        industrial focus. Guiding students in IoT and Web
-                        Development capstone projects.
-                    </p>
+                        <li class="flex gap-4 italic">
+                            <span class="text-white/20">/</span> Mengajarkan kurikulum
+                            TJKT berfokus pada standar industri dan keamanan jaringan.
+                        </li>
+                        <li class="flex gap-4 italic">
+                            <span class="text-white/20">/</span> Menyusun modul teknis
+                            untuk Firewall/VPN dan dasar-dasar pemrograman.
+                        </li>
+                        <li class="flex gap-4 italic">
+                            <span class="text-white/20">/</span> Membimbing proyek
+                            Capstone siswa yang mencakup sistem IoT dan Web tingkat
+                            lanjut.
+                        </li>
+                    </ul>
+
+                    <div class="flex flex-wrap gap-3">
+                        {
+                            ["Networking", "Pedagogy", "IoT", "Security"].map(
+                                (tag) => (
+                                    <span class="px-3 py-1 rounded-sm border border-white/10 text-[8px] font-black uppercase text-white/40 tracking-widest">
+                                        {tag}
+                                    </span>
+                                ),
+                            )
+                        }
+                    </div>
                 </div>
             </div>
         </div>

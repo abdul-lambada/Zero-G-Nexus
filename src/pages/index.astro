@@ -4,9 +4,10 @@ import Hero from "../components/Hero.astro";
 import Skills from "../components/Skills.astro";
 import Projects from "../components/Projects.astro";
 import Experience from "../components/Experience.astro";
+import Credentials from "../components/Credentials.astro";
 ---
 
-<Layout title="Abdul Kholik | Software Engineer & IoT Specialist">
+<Layout title="Abdul Kholik | Software Engineer & Spesialis IoT">
 	<!-- Interactive Visual Elements -->
 	<div class="nexus-grid"></div>
 
@@ -15,6 +16,7 @@ import Experience from "../components/Experience.astro";
 		<Skills />
 		<Projects />
 		<Experience />
+		<Credentials />
 
 		<section id="contact" class="py-40 px-6">
 			<div
@@ -33,29 +35,29 @@ import Experience from "../components/Experience.astro";
 				<div
 					class="inline-block px-4 py-2 rounded-full border border-white/10 text-[10px] font-black uppercase tracking-[0.4em] mb-12 text-white/40"
 				>
-					Neural Uplink Ready
+					Uplink Neural Siap
 				</div>
 
 				<h2
 					class="text-5xl md:text-8xl font-black mb-12 font-heading tracking-tighter leading-none text-white"
 				>
-					READY TO<br />
-					<span class="text-gradient">COLLABORATE?</span>
+					SIAP UNTUK<br />
+					<span class="text-gradient">KOLABORASI?</span>
 				</h2>
 
 				<p
 					class="text-white/40 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed font-light mb-16 px-4"
 				>
-					Whether it's a complex web ecosystem or a hardware-cloud
-					integration, let's build something extraordinary.
+					Baik itu ekosistem web yang kompleks atau integrasi
+					hardware-cloud, mari kita bangun sesuatu yang luar biasa.
 				</p>
 
 				<div class="flex flex-wrap justify-center gap-12 mb-20">
 					{
 						[
-							{ label: "Response Time", val: "~2H" },
+							{ label: "Waktu Respon", val: "~2J" },
 							{ label: "Uptime", val: "24/7" },
-							{ label: "Neural Link", val: "SECURE" },
+							{ label: "Koneksi Neural", val: "AMAN" },
 						].map((stat) => (
 							<div class="flex flex-col items-center gap-2">
 								<span class="text-3xl font-black font-heading text-white">
@@ -73,7 +75,7 @@ import Experience from "../components/Experience.astro";
 					href="mailto:engineertekno@gmail.com"
 					class="btn-nexus-primary !text-xs !tracking-[0.3em]"
 				>
-					Initiate Connection
+					Inisiasi Koneksi
 				</a>
 			</div>
 		</section>
@@ -97,8 +99,8 @@ import Experience from "../components/Experience.astro";
 					<p
 						class="text-white/30 text-sm max-w-sm leading-relaxed font-light"
 					>
-						Software Engineer specializing in Laravel & IoT
-						Integration. Based in Majalengka, Jawa Barat.
+						Software Engineer yang berspesialisasi dalam integrasi
+						Laravel & IoT. Berdomisili di Majalengka, Jawa Barat.
 					</p>
 				</div>
 
@@ -106,22 +108,26 @@ import Experience from "../components/Experience.astro";
 					<h4
 						class="text-[10px] font-black uppercase tracking-[0.4em] mb-8 text-white/50"
 					>
-						Navigation
+						Navigasi
 					</h4>
 					<ul class="flex flex-col gap-4">
 						{
-							["Home", "About", "Projects", "Experience"].map(
-								(link) => (
-									<li>
-										<a
-											href={`#${link.toLowerCase()}`}
-											class="text-xs uppercase tracking-widest text-white/30 hover:text-accent-primary transition-colors"
-										>
-											{link}
-										</a>
-									</li>
-								),
-							)
+							[
+								{ label: "Beranda", id: "home" },
+								{ label: "Tentang", id: "about" },
+								{ label: "Proyek", id: "projects" },
+								{ label: "Pengalaman", id: "experience" },
+								{ label: "Kredensial", id: "credentials" },
+							].map((link) => (
+								<li>
+									<a
+										href={`#${link.id}`}
+										class="text-xs uppercase tracking-widest text-white/30 hover:text-accent-primary transition-colors"
+									>
+										{link.label}
+									</a>
+								</li>
+							))
 						}
 					</ul>
 				</div>
@@ -155,7 +161,7 @@ import Experience from "../components/Experience.astro";
 				<p
 					class="text-white/20 text-[10px] uppercase tracking-[0.2em] font-medium"
 				>
-					© 2026 ABDUL KHOLIK. PORTFOLIO ENGINE POWERED BY AI.
+					© 2026 ABDUL KHOLIK. PORTFOLIO ENGINE DIMOTORI OLEH AI.
 				</p>
 				<div class="flex gap-4">
 					<div
@@ -164,7 +170,7 @@ import Experience from "../components/Experience.astro";
 					</div>
 					<span
 						class="text-[10px] uppercase tracking-[0.3em] text-white/40"
-						>Nexus Network Active</span
+						>Nexus Network Aktif</span
 					>
 				</div>
 			</div>
