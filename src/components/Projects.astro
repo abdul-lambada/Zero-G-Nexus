@@ -1,0 +1,81 @@
+---
+import FloatingElement from "./FloatingElement.astro";
+
+const projects = [
+    {
+        title: "IoT-Based Biometric Attendance",
+        role: "Full Stack Lead",
+        tech: "Laravel 10, MySQL, C++ (ESP32)",
+        desc: "End-to-end system connecting fingerprint sensors to cloud servers with real-time JSON payloads.",
+        icon: "👤",
+    },
+    {
+        title: "SPA Auth & Management",
+        role: "Lead Developer",
+        tech: "Laravel 9, Vue.js 3, Sanctum",
+        desc: "Single Page Application with total separation of concern, token-based authentication, and Axios interceptors.",
+        icon: "🔐",
+    },
+    {
+        title: "School Resource Planning",
+        role: "Founder / Lead Dev",
+        tech: "Laravel, MySQL, Bootstrap 5",
+        desc: "SaaS solution for vocational school administration, financial tracking (e-SPP), and RBAC management.",
+        icon: "🏫",
+    },
+];
+---
+
+<section id="projects" class="py-40 px-6 relative bg-white/[0.02]">
+    <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col items-center mb-32 text-center">
+            <div
+                class="inline-block px-4 py-2 rounded-full border border-accent-tertiary/20 text-accent-tertiary text-[10px] font-black uppercase tracking-[0.5em] mb-8"
+            >
+                Deployment Phase
+            </div>
+            <h2
+                class="text-6xl md:text-8xl font-black font-heading tracking-tighter leading-none mb-10"
+            >
+                FEATURED<br />
+                <span class="text-gradient">PROJECTS</span>
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+            {
+                projects.map((project, index) => (
+                    <FloatingElement
+                        speed={0.5 + index * 0.1}
+                        rotation={index % 2 === 0 ? 5 : -5}
+                    >
+                        <div class="glass-panel p-12 group hover:border-accent-tertiary/30 transition-all duration-700 h-full flex flex-col">
+                            <div class="text-5xl mb-8 group-hover:scale-110 transition-transform duration-500">
+                                {project.icon}
+                            </div>
+                            <h3 class="text-3xl font-black font-heading mb-4 uppercase text-white leading-none">
+                                {project.title}
+                            </h3>
+                            <p class="text-[10px] font-bold text-accent-tertiary uppercase tracking-[0.2em] mb-6">
+                                {project.role}
+                            </p>
+
+                            <p class="text-white/50 text-sm font-light leading-relaxed mb-8 flex-grow">
+                                {project.desc}
+                            </p>
+
+                            <div class="pt-8 border-t border-white/5 mt-auto">
+                                <span class="text-[9px] font-black uppercase tracking-widest text-white/30 block mb-2">
+                                    Stack:
+                                </span>
+                                <p class="text-xs font-bold text-white/70">
+                                    {project.tech}
+                                </p>
+                            </div>
+                        </div>
+                    </FloatingElement>
+                ))
+            }
+        </div>
+    </div>
+</section>

@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100;300;400;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --color-nexus-bg: #050505;
+  }
+
+  html {
+    scroll-behavior: initial;
+  }
+
+  body {
+    background-color: var(--color-nexus-bg);
+    @apply text-white font-sans antialiased selection:bg-accent-primary selection:text-nexus-bg;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply transition-all duration-500 backdrop-blur-xl border border-white/10 bg-white/[0.02] rounded-[2rem];
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  }
+
+  .glass-panel:hover {
+    @apply border-white/20 bg-white/[0.05];
+  }
+
+  .btn-nexus {
+    @apply relative px-10 py-4 font-black uppercase tracking-[0.2em] text-[10px] rounded-full overflow-hidden transition-all duration-500;
+  }
+
+  .btn-nexus-primary {
+    @apply btn-nexus bg-white text-black hover:bg-accent-primary hover:scale-105;
+  }
+
+  .btn-nexus-outline {
+    @apply btn-nexus border border-white/20 text-white hover:border-accent-primary hover:bg-white/5;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-accent-primary via-white to-accent-secondary bg-clip-text text-transparent;
+    background-size: 200% auto;
+    animation: textGradient 5s linear infinite;
+  }
+}
+
+@keyframes textGradient {
+  0% {
+    background-position: 0% center;
+  }
+
+  100% {
+    background-position: 200% center;
+  }
+}
+
+/* Base UI Elements */
+.noise-texture {
+  @apply fixed inset-0 opacity-[0.02] pointer-events-none z-[9999];
+  background: url('https://grainy-gradients.vercel.app/noise.svg');
+}
+
+.nexus-grid {
+  @apply fixed inset-0 -z-50 pointer-events-none opacity-[0.03];
+  background-image:
+    linear-gradient(to right, #ffffff 1px, transparent 1px),
+    linear-gradient(to bottom, #ffffff 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.orb {
+  @apply absolute rounded-full blur-[120px] pointer-events-none -z-10 opacity-20;
+}

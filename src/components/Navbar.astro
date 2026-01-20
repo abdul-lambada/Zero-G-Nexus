@@ -1,0 +1,48 @@
+---
+
+---
+
+<nav
+    class="fixed top-8 left-1/2 -translate-x-1/2 z-[1000] w-[calc(100%-48px)] max-w-5xl"
+>
+    <div
+        class="glass-panel px-8 py-4 flex items-center justify-between border-white/[0.05]"
+    >
+        <div class="flex items-center gap-4">
+            <div
+                class="w-10 h-10 bg-accent-primary rounded-xl flex items-center justify-center font-black text-nexus-bg text-sm"
+            >
+                0G
+            </div>
+            <div class="hidden sm:block">
+                <span
+                    class="font-heading font-black text-lg tracking-tighter block leading-none"
+                    >ZERO-G</span
+                >
+                <span
+                    class="text-[8px] uppercase tracking-[0.4em] text-accent-primary font-bold"
+                    >Nexus System</span
+                >
+            </div>
+        </div>
+
+        <div class="flex items-center gap-10">
+            <div class="hidden md:flex items-center gap-8">
+                {
+                    ["About", "Projects", "Experience"].map((item) => (
+                        <a
+                            href={`#${item.toLowerCase()}`}
+                            class="text-[10px] font-black uppercase tracking-[0.3em] hover:text-accent-primary transition-colors"
+                        >
+                            {item}
+                        </a>
+                    ))
+                }
+            </div>
+
+            <div class="w-[1px] h-6 bg-white/10 hidden md:block"></div>
+
+            <a href="#" class="btn-nexus-primary !px-6 !py-2.5"> Connect </a>
+        </div>
+    </div>
+</nav>

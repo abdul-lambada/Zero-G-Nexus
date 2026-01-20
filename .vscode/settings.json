@@ -1,0 +1,10 @@
+{
+    "css.customData": [],
+    "css.lint.unknownAtRules": "ignore",
+    "tailwindCSS.includeLanguages": {
+        "astro": "html"
+    },
+    "files.associations": {
+        "*.css": "tailwindcss"
+    }
+}

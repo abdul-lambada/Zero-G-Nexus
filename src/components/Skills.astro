@@ -1,0 +1,83 @@
+---
+import FloatingElement from "./FloatingElement.astro";
+
+const tools = [
+  {
+    name: "Laravel",
+    level: "v11",
+    color: "#FF2D20",
+    desc: "Backend Specialist",
+  },
+  { name: "Vue.js", level: "v3", color: "#41B883", desc: "Frontend Engine" },
+  { name: "ESP32", level: "IoT", color: "#E7352C", desc: "Hardware Link" },
+  { name: "MySQL", level: "DB", color: "#4479A1", desc: "Complex Architect" },
+  { name: "C++", level: "Arduino", color: "#00599C", desc: "Low-Level Dev" },
+  { name: "Git", level: "DevOps", color: "#F05032", desc: "CI/CD Flow" },
+];
+---
+
+<section id="about" class="py-40 px-6 relative">
+  <div class="max-w-7xl mx-auto">
+    <div
+      class="grid grid-cols-1 lg:grid-cols-[0.8fr_1.2fr] gap-20 items-end mb-32"
+    >
+      <div>
+        <div class="flex items-center gap-3 mb-6">
+          <div class="h-10 w-[2px] bg-accent-secondary"></div>
+          <span
+            class="text-[10px] font-black uppercase tracking-[0.4em] text-accent-secondary"
+            >Technical Arsenal</span
+          >
+        </div>
+        <h2
+          class="text-6xl md:text-7xl font-black font-heading leading-none uppercase"
+        >
+          Core<br />Capabilities
+        </h2>
+      </div>
+      <p class="text-white/40 text-lg max-w-md font-light leading-relaxed">
+        Expertise spanning from <span class="text-white font-medium"
+          >high-level web ecosystems</span
+        > to <span class="text-white font-medium"
+          >embedded hardware programming</span
+        >.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {
+        tools.map((tool, index) => (
+          <FloatingElement
+            speed={0.4 + index * 0.05}
+            rotation={2}
+            float={index % 2 === 0}
+          >
+            <div class="skill-card glass-panel p-10 group relative overflow-hidden border-white/5 hover:border-accent-secondary/30 transition-all duration-700 h-full">
+              <div
+                class="absolute -bottom-10 -right-10 w-32 h-32 blur-[60px] opacity-0 group-hover:opacity-20 transition-opacity duration-700"
+                style={`background-color: ${tool.color}`}
+              />
+
+              <div class="flex justify-between items-start mb-12">
+                <span class="text-4xl font-black font-heading tracking-tighter group-hover:text-accent-primary transition-colors duration-500 text-white">
+                  {tool.name}
+                </span>
+                <span class="text-[10px] font-black tracking-[0.2em] text-white/20 group-hover:text-white/50 transition-colors uppercase">
+                  {tool.level}
+                </span>
+              </div>
+
+              <p class="text-[10px] font-black uppercase tracking-[0.3em] text-accent-secondary mb-4 opacity-70">
+                {tool.desc}
+              </p>
+
+              <div class="w-full h-[1px] bg-white/5 relative overflow-hidden">
+                <div class="absolute inset-0 bg-accent-secondary scale-x-0 group-hover:scale-x-100 transition-transform duration-1000 origin-left" />
+              </div>
+            </div>
+          </FloatingElement>
+        ))
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,73 @@
+---
+interface Props {
+  class?: string;
+  speed?: number;
+  rotation?: number;
+  float?: boolean;
+}
+
+const {
+  class: className = "",
+  speed = 1,
+  rotation = 5,
+  float = true,
+} = Astro.props;
+---
+
+<div
+  class={`nexus-floating ${className}`}
+  data-speed={speed}
+  data-rotation={rotation}
+  data-float={float}
+>
+  <slot />
+</div>
+
+<script>
+  import { gsap } from "gsap";
+
+  const items = document.querySelectorAll(".nexus-floating");
+
+  items.forEach((item) => {
+    const speed = parseFloat(item.getAttribute("data-speed") || "1");
+    const rot = parseFloat(item.getAttribute("data-rotation") || "5");
+    const shouldFloat = item.getAttribute("data-float") === "true";
+
+    // 1. Initial Float Animation
+    if (shouldFloat) {
+      gsap.to(item, {
+        y: `-=${20 * speed}`,
+        rotation: `+=${rot}`,
+        duration: 2 + Math.random() * 2,
+        repeat: -1,
+        yoyo: true,
+        ease: "sine.inOut",
+      });
+    }
+
+    // 2. Advanced Parallax / Mouse interaction
+    window.addEventListener("mousemove", (e) => {
+      const { clientX, clientY } = e;
+      const moveX = (clientX / window.innerWidth - 0.5) * 60 * speed;
+      const moveY = (clientY / window.innerHeight - 0.5) * 60 * speed;
+
+      gsap.to(item, {
+        x: moveX,
+        y: moveY + (shouldFloat ? -10 : 0), // Base offset if floating
+        duration: 1.2,
+        ease: "power2.out",
+        overwrite: "auto",
+      });
+    });
+
+    // 3. Magnetic Effect (Optional for small items)
+    if (item.classList.contains("magnetic")) {
+      item.addEventListener("mouseenter", () => {
+        gsap.to(item, { scale: 1.1, duration: 0.3 });
+      });
+      item.addEventListener("mouseleave", () => {
+        gsap.to(item, { scale: 1, duration: 0.3 });
+      });
+    }
+  });
+</script>

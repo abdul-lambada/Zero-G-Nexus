@@ -1,0 +1,172 @@
+---
+import FloatingElement from "./FloatingElement.astro";
+---
+
+<section
+    class="min-h-screen relative flex items-center justify-center pt-32 pb-20 px-6"
+>
+    <!-- Dynamic Background Orbs -->
+    <div
+        class="orb w-[500px] h-[500px] bg-accent-primary top-[-10%] left-[-10%]"
+    >
+    </div>
+    <div
+        class="orb w-[400px] h-[400px] bg-accent-secondary bottom-[-10%] right-[-10%] opacity-10"
+    >
+    </div>
+    <div
+        class="orb w-[300px] h-[300px] bg-accent-tertiary top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-5"
+    >
+    </div>
+
+    <div
+        class="max-w-7xl w-full grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-20 items-center"
+    >
+        <!-- Hero Info -->
+        <div class="relative z-10">
+            <FloatingElement speed={0.3} rotation={0} float={false}>
+                <div class="flex items-center gap-3 mb-10 group cursor-default">
+                    <div
+                        class="h-[1px] w-12 bg-accent-primary group-hover:w-20 transition-all duration-500"
+                    >
+                    </div>
+                    <span
+                        class="text-[10px] font-black uppercase tracking-[0.5em] text-accent-primary"
+                        >SOFTWARE ENGINEER / IOT SPECIALIST</span
+                    >
+                </div>
+            </FloatingElement>
+
+            <h1
+                class="text-[clamp(3.5rem,10vw,7.5rem)] font-black leading-[0.8] mb-12 flex flex-col"
+            >
+                <span class="block tracking-[-0.05em]">ABDUL</span>
+                <span class="text-gradient tracking-[-0.05em]">KHOLIK</span>
+            </h1>
+
+            <p
+                class="text-xl text-white/50 max-w-xl mb-16 leading-relaxed font-light"
+            >
+                Full Stack Developer specializing in <span
+                    class="text-white font-medium"
+                    >Laravel & IoT Integration</span
+                >. Building scalable RESTful APIs and connecting hardware to the
+                cloud.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-6">
+                <a href="#projects" class="btn-nexus-primary">
+                    View Projects
+                </a>
+                <a href="#contact" class="btn-nexus-outline"> Get In Touch </a>
+            </div>
+
+            <!-- Stats / Trust -->
+            <div class="mt-20 flex gap-12 border-t border-white/5 pt-12">
+                <div>
+                    <p
+                        class="text-2xl font-black font-heading mb-1 text-accent-primary"
+                    >
+                        LARAVEL
+                    </p>
+                    <p
+                        class="text-[8px] uppercase tracking-widest text-white/30 font-bold"
+                    >
+                        Backend Mastery
+                    </p>
+                </div>
+                <div>
+                    <p
+                        class="text-2xl font-black font-heading mb-1 text-accent-secondary"
+                    >
+                        ESP32
+                    </p>
+                    <p
+                        class="text-[8px] uppercase tracking-widest text-white/30 font-bold"
+                    >
+                        IoT Architecture
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero Interactive Visual -->
+        <div class="relative flex items-center justify-center">
+            <!-- Main Core Element -->
+            <FloatingElement speed={1.5} rotation={10} class="z-20">
+                <div
+                    class="w-72 h-96 glass-panel p-10 flex flex-col justify-between group cursor-none"
+                >
+                    <div class="relative">
+                        <div
+                            class="text-6xl mb-8 group-hover:scale-110 transition-transform duration-500"
+                        >
+                            💻
+                        </div>
+                        <h3
+                            class="text-3xl font-black font-heading leading-none mb-4 uppercase text-white"
+                        >
+                            SYSTEM<br />ARCHITECT
+                        </h3>
+                    </div>
+                    <p
+                        class="text-[10px] uppercase tracking-[0.2em] text-accent-primary font-black"
+                    >
+                        Connecting Worlds...
+                    </p>
+                </div>
+            </FloatingElement>
+
+            <!-- Satellite Elements -->
+            <FloatingElement
+                speed={0.7}
+                rotation={-20}
+                class="absolute top-0 -left-10 z-30"
+            >
+                <div
+                    class="w-16 h-16 glass-panel flex items-center justify-center text-2xl border-accent-primary/20"
+                >
+                    🛠️
+                </div>
+            </FloatingElement>
+
+            <FloatingElement
+                speed={2}
+                rotation={15}
+                class="absolute bottom-10 -right-5 z-10"
+            >
+                <div
+                    class="w-20 h-24 glass-panel flex items-center justify-center text-3xl border-accent-secondary/20"
+                >
+                    📡
+                </div>
+            </FloatingElement>
+
+            <FloatingElement
+                speed={1}
+                rotation={5}
+                class="absolute -top-10 right-10 z-0"
+            >
+                <div
+                    class="w-32 h-32 rounded-full border border-white/5 backdrop-blur-sm flex items-center justify-center text-xs font-black uppercase tracking-widest text-white/20 animate-spin-slow"
+                >
+                    • PHP • IOT • VUE •
+                </div>
+            </FloatingElement>
+        </div>
+    </div>
+</section>
+
+<style>
+    @keyframes spin-slow {
+        from {
+            transform: rotate(0deg);
+        }
+        to {
+            transform: rotate(360deg);
+        }
+    }
+    .animate-spin-slow {
+        animation: spin-slow 12s linear infinite;
+    }
+</style>

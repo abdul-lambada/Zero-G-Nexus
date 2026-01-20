@@ -1,0 +1,194 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Hero from "../components/Hero.astro";
+import Skills from "../components/Skills.astro";
+import Projects from "../components/Projects.astro";
+import Experience from "../components/Experience.astro";
+---
+
+<Layout title="Abdul Kholik | Software Engineer & IoT Specialist">
+	<!-- Interactive Visual Elements -->
+	<div class="nexus-grid"></div>
+
+	<main class="relative z-10 w-full">
+		<Hero />
+		<Skills />
+		<Projects />
+		<Experience />
+
+		<section id="contact" class="py-40 px-6">
+			<div
+				class="max-w-7xl mx-auto glass-panel p-20 flex flex-col items-center text-center overflow-hidden relative"
+			>
+				<!-- Decoration -->
+				<div
+					class="absolute top-0 right-0 w-64 h-64 bg-accent-primary/5 blur-[100px] -translate-y-1/2 translate-x-1/2"
+				>
+				</div>
+				<div
+					class="absolute bottom-0 left-0 w-64 h-64 bg-accent-tertiary/5 blur-[100px] translate-y-1/2 -translate-x-1/2"
+				>
+				</div>
+
+				<div
+					class="inline-block px-4 py-2 rounded-full border border-white/10 text-[10px] font-black uppercase tracking-[0.4em] mb-12 text-white/40"
+				>
+					Neural Uplink Ready
+				</div>
+
+				<h2
+					class="text-5xl md:text-8xl font-black mb-12 font-heading tracking-tighter leading-none text-white"
+				>
+					READY TO<br />
+					<span class="text-gradient">COLLABORATE?</span>
+				</h2>
+
+				<p
+					class="text-white/40 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed font-light mb-16 px-4"
+				>
+					Whether it's a complex web ecosystem or a hardware-cloud
+					integration, let's build something extraordinary.
+				</p>
+
+				<div class="flex flex-wrap justify-center gap-12 mb-20">
+					{
+						[
+							{ label: "Response Time", val: "~2H" },
+							{ label: "Uptime", val: "24/7" },
+							{ label: "Neural Link", val: "SECURE" },
+						].map((stat) => (
+							<div class="flex flex-col items-center gap-2">
+								<span class="text-3xl font-black font-heading text-white">
+									{stat.val}
+								</span>
+								<span class="text-[8px] uppercase tracking-[0.3em] text-white/30 font-bold">
+									{stat.label}
+								</span>
+							</div>
+						))
+					}
+				</div>
+
+				<a
+					href="mailto:engineertekno@gmail.com"
+					class="btn-nexus-primary !text-xs !tracking-[0.3em]"
+				>
+					Initiate Connection
+				</a>
+			</div>
+		</section>
+
+		<footer class="py-20 border-t border-white/5 relative overflow-hidden">
+			<div
+				class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20"
+			>
+				<div class="col-span-1 lg:col-span-2">
+					<div class="flex items-center gap-4 mb-8">
+						<div
+							class="w-10 h-10 bg-white rounded-xl flex items-center justify-center font-black text-black"
+						>
+							AK
+						</div>
+						<span
+							class="font-heading font-black text-2xl tracking-tighter text-white uppercase"
+							>Abdul Kholik</span
+						>
+					</div>
+					<p
+						class="text-white/30 text-sm max-w-sm leading-relaxed font-light"
+					>
+						Software Engineer specializing in Laravel & IoT
+						Integration. Based in Majalengka, Jawa Barat.
+					</p>
+				</div>
+
+				<div>
+					<h4
+						class="text-[10px] font-black uppercase tracking-[0.4em] mb-8 text-white/50"
+					>
+						Navigation
+					</h4>
+					<ul class="flex flex-col gap-4">
+						{
+							["Home", "About", "Projects", "Experience"].map(
+								(link) => (
+									<li>
+										<a
+											href={`#${link.toLowerCase()}`}
+											class="text-xs uppercase tracking-widest text-white/30 hover:text-accent-primary transition-colors"
+										>
+											{link}
+										</a>
+									</li>
+								),
+							)
+						}
+					</ul>
+				</div>
+
+				<div>
+					<h4
+						class="text-[10px] font-black uppercase tracking-[0.4em] mb-8 text-white/50"
+					>
+						Neural Feed
+					</h4>
+					<ul class="flex flex-col gap-4">
+						<li>
+							<a
+								href="https://linkedin.com/in/abdul-kholik-lambada"
+								class="text-xs uppercase tracking-widest text-white/30 hover:text-accent-tertiary transition-colors"
+								>LinkedIn</a>
+						</li>
+						<li>
+							<a
+								href="https://github.com/abdul-lambada"
+								class="text-xs uppercase tracking-widest text-white/30 hover:text-accent-tertiary transition-colors"
+								>Github</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+
+			<div
+				class="max-w-7xl mx-auto px-6 flex flex-col md:row items-center justify-between gap-8 md:flex-row pt-12 border-t border-white/5"
+			>
+				<p
+					class="text-white/20 text-[10px] uppercase tracking-[0.2em] font-medium"
+				>
+					© 2026 ABDUL KHOLIK. PORTFOLIO ENGINE POWERED BY AI.
+				</p>
+				<div class="flex gap-4">
+					<div
+						class="w-2 h-2 bg-accent-primary rounded-full animate-pulse"
+					>
+					</div>
+					<span
+						class="text-[10px] uppercase tracking-[0.3em] text-white/40"
+						>Nexus Network Active</span
+					>
+				</div>
+			</div>
+		</footer>
+	</main>
+</Layout>
+
+<script>
+	import { gsap } from "gsap";
+	import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+	gsap.registerPlugin(ScrollTrigger);
+
+	// Smooth appearance for all sections
+	gsap.utils.toArray("section").forEach((section: any) => {
+		gsap.from(section, {
+			opacity: 0,
+			y: 60,
+			duration: 1.5,
+			ease: "power4.out",
+			scrollTrigger: {
+				trigger: section,
+				start: "top 85%",
+			},
+		});
+	});
+</script>
