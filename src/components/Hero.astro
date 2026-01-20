@@ -1,5 +1,8 @@
 ---
 import FloatingElement from "./FloatingElement.astro";
+
+const summary =
+    "Full Stack Developer specializing in Laravel & IoT Integration. Experienced in building scalable RESTful APIs, Single Page Applications (SPA), and hardware-to-cloud connectivity. Active in EdTech solutions and Google Cloud programs, focusing on Clean Code and MVC patterns.";
 ---
 
 <section
@@ -7,20 +10,16 @@ import FloatingElement from "./FloatingElement.astro";
 >
     <!-- Dynamic Background Orbs -->
     <div
-        class="orb w-[500px] h-[500px] bg-accent-primary top-[-10%] left-[-10%]"
+        class="orb w-[600px] h-[600px] bg-accent-primary top-[-15%] left-[-15%] opacity-10"
     >
     </div>
     <div
-        class="orb w-[400px] h-[400px] bg-accent-secondary bottom-[-10%] right-[-10%] opacity-10"
-    >
-    </div>
-    <div
-        class="orb w-[300px] h-[300px] bg-accent-tertiary top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-5"
+        class="orb w-[500px] h-[500px] bg-accent-secondary bottom-[-15%] right-[-15%] opacity-10"
     >
     </div>
 
     <div
-        class="max-w-7xl w-full grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-20 items-center"
+        class="max-w-7xl w-full grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-20 items-center"
     >
         <!-- Hero Info -->
         <div class="relative z-10">
@@ -38,53 +37,104 @@ import FloatingElement from "./FloatingElement.astro";
             </FloatingElement>
 
             <h1
-                class="text-[clamp(3.5rem,10vw,7.5rem)] font-black leading-[0.8] mb-12 flex flex-col"
+                class="text-[clamp(3.5rem,10vw,7.5rem)] font-black leading-[0.85] mb-8 flex flex-col"
             >
-                <span class="block tracking-[-0.05em]">ABDUL</span>
+                <span class="block tracking-[-0.05em] text-white">ABDUL</span>
                 <span class="text-gradient tracking-[-0.05em]">KHOLIK</span>
             </h1>
 
             <p
-                class="text-xl text-white/50 max-w-xl mb-16 leading-relaxed font-light"
+                class="text-xl text-white/60 max-w-2xl mb-12 leading-relaxed font-light"
             >
-                Full Stack Developer specializing in <span
-                    class="text-white font-medium"
-                    >Laravel & IoT Integration</span
-                >. Building scalable RESTful APIs and connecting hardware to the
-                cloud.
+                {summary}
             </p>
 
-            <div class="flex flex-col sm:flex-row gap-6">
+            <div class="flex flex-col sm:flex-row gap-6 mb-16">
                 <a href="#projects" class="btn-nexus-primary">
-                    View Projects
+                    <span class="flex items-center gap-2">
+                        Explore Projects
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            class="w-4 h-4"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            stroke="currentColor"
+                        >
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </span>
                 </a>
-                <a href="#contact" class="btn-nexus-outline"> Get In Touch </a>
+                <a
+                    href="/CV_ABDUL KHOLIK.pdf"
+                    download
+                    class="btn-nexus-outline"
+                >
+                    <span class="flex items-center gap-2">
+                        Download CV
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            class="w-4 h-4"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            stroke="currentColor"
+                        >
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5l5 5v11a2 2 0 01-2 2z"
+                            ></path>
+                        </svg>
+                    </span>
+                </a>
             </div>
 
-            <!-- Stats / Trust -->
-            <div class="mt-20 flex gap-12 border-t border-white/5 pt-12">
+            <!-- Contact Grid for HR -->
+            <div
+                class="grid grid-cols-2 sm:grid-cols-4 gap-8 pt-12 border-t border-white/5"
+            >
                 <div>
                     <p
-                        class="text-2xl font-black font-heading mb-1 text-accent-primary"
+                        class="text-[8px] uppercase tracking-widest text-white/30 font-bold mb-2"
                     >
-                        LARAVEL
+                        Location
                     </p>
-                    <p
-                        class="text-[8px] uppercase tracking-widest text-white/30 font-bold"
-                    >
-                        Backend Mastery
+                    <p class="text-xs font-bold text-white uppercase">
+                        Majalengka, ID
                     </p>
                 </div>
                 <div>
                     <p
-                        class="text-2xl font-black font-heading mb-1 text-accent-secondary"
+                        class="text-[8px] uppercase tracking-widest text-white/30 font-bold mb-2"
                     >
-                        ESP32
+                        Experience
                     </p>
+                    <p class="text-xs font-bold text-white uppercase">
+                        2+ Years
+                    </p>
+                </div>
+                <div>
                     <p
-                        class="text-[8px] uppercase tracking-widest text-white/30 font-bold"
+                        class="text-[8px] uppercase tracking-widest text-white/30 font-bold mb-2"
                     >
-                        IoT Architecture
+                        Availability
+                    </p>
+                    <p class="text-xs font-bold text-accent-primary uppercase">
+                        Open to Work
+                    </p>
+                </div>
+                <div>
+                    <p
+                        class="text-[8px] uppercase tracking-widest text-white/30 font-bold mb-2"
+                    >
+                        Neural Stack
+                    </p>
+                    <p class="text-xs font-bold text-white uppercase">
+                        Full Stack
                     </p>
                 </div>
             </div>
@@ -92,65 +142,64 @@ import FloatingElement from "./FloatingElement.astro";
 
         <!-- Hero Interactive Visual -->
         <div class="relative flex items-center justify-center">
-            <!-- Main Core Element -->
-            <FloatingElement speed={1.5} rotation={10} class="z-20">
+            <FloatingElement speed={1.5} rotation={5} class="z-20">
                 <div
-                    class="w-72 h-96 glass-panel p-10 flex flex-col justify-between group cursor-none"
+                    class="w-72 h-96 glass-panel p-10 flex flex-col justify-between group overflow-hidden"
                 >
+                    <div
+                        class="absolute inset-0 bg-accent-primary/5 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"
+                    >
+                    </div>
                     <div class="relative">
                         <div
                             class="text-6xl mb-8 group-hover:scale-110 transition-transform duration-500"
                         >
-                            💻
+                            🚀
                         </div>
                         <h3
-                            class="text-3xl font-black font-heading leading-none mb-4 uppercase text-white"
+                            class="text-3xl font-black font-heading leading-none mb-4 uppercase text-white tracking-tighter"
                         >
-                            SYSTEM<br />ARCHITECT
+                            MISSION<br />OBJECTIVE
                         </h3>
+                        <p
+                            class="text-[10px] text-white/40 leading-relaxed font-light"
+                        >
+                            Building highly scalable web ecosystems and
+                            intelligent hardware integrations.
+                        </p>
                     </div>
-                    <p
-                        class="text-[10px] uppercase tracking-[0.2em] text-accent-primary font-black"
-                    >
-                        Connecting Worlds...
-                    </p>
+                    <div class="pt-6 border-t border-white/10">
+                        <p
+                            class="text-[10px] uppercase tracking-[0.2em] text-accent-primary font-black"
+                        >
+                            Link Established
+                        </p>
+                    </div>
                 </div>
             </FloatingElement>
 
-            <!-- Satellite Elements -->
+            <!-- Floating Tech Orbs -->
             <FloatingElement
-                speed={0.7}
-                rotation={-20}
-                class="absolute top-0 -left-10 z-30"
+                speed={0.8}
+                rotation={-15}
+                class="absolute -top-10 -left-10 z-10"
             >
                 <div
-                    class="w-16 h-16 glass-panel flex items-center justify-center text-2xl border-accent-primary/20"
+                    class="w-16 h-16 glass-panel flex items-center justify-center text-2xl border-accent-secondary/30"
                 >
-                    🛠️
+                    🐘
                 </div>
             </FloatingElement>
 
             <FloatingElement
                 speed={2}
-                rotation={15}
-                class="absolute bottom-10 -right-5 z-10"
+                rotation={20}
+                class="absolute bottom-5 -right-10 z-30"
             >
                 <div
-                    class="w-20 h-24 glass-panel flex items-center justify-center text-3xl border-accent-secondary/20"
+                    class="w-20 h-20 glass-panel flex items-center justify-center text-3xl border-accent-tertiary/30"
                 >
                     📡
-                </div>
-            </FloatingElement>
-
-            <FloatingElement
-                speed={1}
-                rotation={5}
-                class="absolute -top-10 right-10 z-0"
-            >
-                <div
-                    class="w-32 h-32 rounded-full border border-white/5 backdrop-blur-sm flex items-center justify-center text-xs font-black uppercase tracking-widest text-white/20 animate-spin-slow"
-                >
-                    • PHP • IOT • VUE •
                 </div>
             </FloatingElement>
         </div>
